@@ -12,7 +12,7 @@ On Pi's Plugins page, choose **Add plugin** and enter:
 git:github.com/codyde/pi-roam-inline-images@release
 ```
 
-It needs Pi Roam 1.12 or newer, and npm on the computer Pi runs on (it comes with [Node.js](https://nodejs.org)).
+It needs Pi Roam 1.12 or newer, and git on the computer Pi runs on (macOS offers to install it).
 
 That works in the Pi Roam Mac app as it is, without npm. It is also on npm, as `npm:@codyde/pi-roam-inline-images`, for a
 Pi that runs on a Node with npm. The Mac app refuses every `npm:` address, as the Node it brings along has none.
