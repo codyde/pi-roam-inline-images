@@ -9,10 +9,11 @@ See images right in the Pi Roam chat, instead of opening each one from its file 
 On Pi's Plugins page, choose **Add plugin** and enter:
 
 ```text
-git:github.com/codyde/pi-roam-inline-images
+npm:@codyde/pi-roam-inline-images
 ```
 
-Or from a terminal: `pi-roam plugin install git:github.com/codyde/pi-roam-inline-images`. It needs Pi Roam 1.12 or newer.
+Or from a terminal: `pi-roam plugin install npm:@codyde/pi-roam-inline-images`. To install from GitHub instead, use
+`git:github.com/codyde/pi-roam-inline-images`. It needs Pi Roam 1.12 or newer.
 
 ## What shows
 

@@ -1,6 +1,6 @@
 {
 	"name": "@codyde/pi-roam-inline-images",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Shows images right in the chat: the ones an answer names, the ones the agent worked with, and the ones you attach.",
 	"keywords": [
 		"pi-roam-plugin"
@@ -27,5 +27,16 @@
 		"test:page": "PI_ROAM_BROWSER_TESTS=1 node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=120000 --test-force-exit \"test/page.test.ts\""
 	},
 	"author": "Cody De Arkland",
-	"repository": "github:codyde/pi-roam-inline-images"
+	"repository": "github:codyde/pi-roam-inline-images",
+	"files": [
+		"*.ts",
+		"*.tsx",
+		"*.css",
+		"plugin.json",
+		"docs",
+		"CHANGELOG.md"
+	],
+	"publishConfig": {
+		"access": "public"
+	}
 }
