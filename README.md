@@ -9,11 +9,13 @@ See images right in the Pi Roam chat, instead of opening each one from its file 
 On Pi's Plugins page, choose **Add plugin** and enter:
 
 ```text
-npm:@codyde/pi-roam-inline-images
+git:github.com/codyde/pi-roam-inline-images
 ```
 
-Or from a terminal: `pi-roam plugin install npm:@codyde/pi-roam-inline-images`. To install from GitHub instead, use
-`git:github.com/codyde/pi-roam-inline-images`. It needs Pi Roam 1.12 or newer.
+It needs Pi Roam 1.12 or newer, and npm on the computer Pi runs on (it comes with [Node.js](https://nodejs.org)).
+
+It is also on npm, as `npm:@codyde/pi-roam-inline-images`. The Mac app (checked with 1.12.0) refuses every `npm:` address
+with "npm isn't available to this Pi", because the Node it brings along has no npm: use the GitHub address there.
 
 ## What shows
 
