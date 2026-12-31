@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "codyde.inline-images",
+	"version": "0.1.1",
+	"title": "Inline images",
+	"description": "Shows images right in the chat: the ones an answer names, the ones the agent worked with, and the ones you attach."
+}

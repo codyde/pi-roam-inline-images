@@ -1,0 +1,50 @@
+/* Pictures under an answer and beside a person's message, in Elanor's tokens. */
+
+.gallery {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--semantic-dimension-space-gap-small);
+	margin-block: var(--semantic-dimension-space-gap-medium) var(--semantic-dimension-space-gap-small);
+}
+
+.gallery[data-align="end"] {
+	justify-content: flex-end;
+}
+
+.picture {
+	display: block;
+	max-inline-size: 100%;
+	padding: 0;
+	overflow: clip;
+	border: 0;
+	border-radius: var(--semantic-dimension-radius-small);
+	outline: var(--semantic-dimension-border-width-small) solid
+		color-mix(in oklab, var(--semantic-color-text-primary) 12%, transparent);
+	background: none;
+	cursor: zoom-in;
+}
+
+.picture:focus-visible {
+	outline: var(--semantic-dimension-border-width-focus-ring) solid var(--semantic-color-focus-ring);
+}
+
+.picture > img {
+	display: block;
+	inline-size: auto;
+	block-size: auto;
+	max-inline-size: 100%;
+	max-block-size: 200px;
+}
+
+.gallery[data-lone] .picture > img {
+	max-block-size: min(480px, 60vh);
+}
+
+.gallery[data-align="end"] .picture > img {
+	max-block-size: 160px;
+}
+
+.gallery[data-align="end"][data-lone] .picture > img {
+	max-block-size: 280px;
+}
